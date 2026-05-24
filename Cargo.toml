@@ -42,7 +42,7 @@ subtle = { version = "2", optional = true }
 # sqlx links the rustls crate regardless of whether TLS is negotiated.
 # FIX: disable sqlx defaults so the Postgres adapter does not pull in
 # sqlx-sqlite, which conflicts with rusqlite's libsqlite3-sys link dependency.
-sqlx = { version = "0.8", default-features = false, features = ["postgres", "runtime-tokio", "tls-rustls"], optional = true }
+sqlx = { version = "0.9", default-features = false, features = ["postgres", "runtime-tokio", "tls-rustls"], optional = true }
 # SHA-256 hashing for the tamper-evident audit log hash chain.
 sha2 = { version = "0.10", optional = true }
 # Hex encoding for SHA-256 digests stored/compared as strings.
